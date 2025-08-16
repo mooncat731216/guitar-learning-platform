@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# 允許搜尋引擎索引的頁面
+Allow: /courses
+Allow: /ranks
+Allow: /search
+Allow: /about
+Allow: /pricing
+
+# 禁止索引的頁面
+Disallow: /admin/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /profile/
+Disallow: /me/
+Disallow: /upload/
+Disallow: /s/
+Disallow: /r/
+
+# 禁止索引私人內容
+Disallow: /courses/*/learn
+Disallow: /courses/*/materials
+
+# 允許但限制頻率的頁面
+Crawl-delay: 1
+
+# Sitemap 位置
+Sitemap: https://guitarlearn.com/sitemap.xml
